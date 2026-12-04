@@ -41,6 +41,10 @@ jobs:
         env:
           QT_QPA_PLATFORM: offscreen
 
+      - name: Embarquer les DLL Qt (Windows)
+        if: runner.os == 'Windows'
+        run: windeployqt --release --no-translations build/bin/PrismaStudio.exe build/bin/prisma_core.dll
+
       - uses: actions/upload-artifact@v4
         with:
           name: prisma-studio-${{ runner.os }}
