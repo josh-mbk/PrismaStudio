@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include "audio/AudioChannel.h"
 #include <QByteArray>
 #include <QElapsedTimer>
@@ -15,7 +16,7 @@ namespace prisma {
 /// Mixeur multi-sources. Un timer précis tire des blocs de 10 ms de chaque canal, les additionne,
 /// applique le volume maître et émet du PCM 16 bits stéréo 48 kHz (audioReady) vers les sorties.
 /// La cadence suit l'horloge système (pas de dérive cumulée).
-class AudioMixer : public QObject {
+class PRISMA_EXPORT AudioMixer : public QObject {
     Q_OBJECT
 public:
     explicit AudioMixer(QObject* parent = nullptr);

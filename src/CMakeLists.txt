@@ -6,6 +6,10 @@ file(GLOB_RECURSE CORE_SOURCES CONFIGURE_DEPENDS
 add_library(prisma_core SHARED ${CORE_SOURCES})
 target_include_directories(prisma_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(prisma_core PUBLIC Qt6::Core Qt6::Gui Qt6::Multimedia Qt6::Network)
+target_compile_definitions(prisma_core PRIVATE PRISMA_CORE_LIBRARY)
+if(MSVC)
+  target_compile_options(prisma_core PUBLIC /utf-8)   # accents corrects dans l'interface
+endif()
 set_target_properties(prisma_core PROPERTIES INSTALL_RPATH "$ORIGIN")
 
 # --- Application (interface Qt Widgets) ---

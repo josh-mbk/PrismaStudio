@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include "core/Property.h"
 #include <QImage>
 #include <QObject>
@@ -7,7 +8,7 @@
 namespace prisma {
 
 /// Filtre vidéo appliqué à l'image d'une source (couleur, fond vert, recadrage...).
-class Filter : public QObject {
+class PRISMA_EXPORT Filter : public QObject {
     Q_OBJECT
 public:
     explicit Filter(QObject* parent = nullptr) : QObject(parent) {}

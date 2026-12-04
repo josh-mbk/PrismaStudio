@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include "core/Source.h"
 #include <QVideoFrame>
 #include <QVideoSink>
@@ -8,7 +9,7 @@ namespace prisma {
 /// Base des sources alimentées par un QVideoSink (caméra, capture, lecteur).
 /// La conversion QVideoFrame -> QImage est faite à la demande, à la cadence du rendu,
 /// pas à la cadence (parfois plus élevée) de la source.
-class VideoSinkSource : public Source {
+class PRISMA_EXPORT VideoSinkSource : public Source {
     Q_OBJECT
 public:
     VideoSinkSource();

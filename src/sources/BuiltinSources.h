@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include "core/Source.h"
 #include "sources/VideoSinkSource.h"
 #include <QAudioBufferOutput>
@@ -12,7 +13,7 @@
 namespace prisma {
 
 /// Couleur unie (utile comme fond).
-class ColorSource : public Source {
+class PRISMA_EXPORT ColorSource : public Source {
     Q_OBJECT
 public:
     QString typeId() const override { return "color"; }
@@ -23,7 +24,7 @@ protected:
 };
 
 /// Image statique (PNG, JPG, BMP, WebP...).
-class ImageSource : public Source {
+class PRISMA_EXPORT ImageSource : public Source {
     Q_OBJECT
 public:
     QString typeId() const override { return "image"; }
@@ -34,7 +35,7 @@ protected:
 };
 
 /// Texte rendu en image (police, taille, couleurs, fond).
-class TextSource : public Source {
+class PRISMA_EXPORT TextSource : public Source {
     Q_OBJECT
 public:
     QString typeId() const override { return "text"; }
@@ -45,7 +46,7 @@ protected:
 };
 
 /// Capture d'un écran entier (QScreenCapture).
-class ScreenCaptureSource : public VideoSinkSource {
+class PRISMA_EXPORT ScreenCaptureSource : public VideoSinkSource {
     Q_OBJECT
 public:
     ScreenCaptureSource();
@@ -61,7 +62,7 @@ private:
 };
 
 /// Capture d'une fenêtre d'application (QWindowCapture).
-class WindowCaptureSource : public VideoSinkSource {
+class PRISMA_EXPORT WindowCaptureSource : public VideoSinkSource {
     Q_OBJECT
 public:
     WindowCaptureSource();
@@ -77,7 +78,7 @@ private:
 };
 
 /// Webcam / caméra / carte d'acquisition vue comme une caméra.
-class CameraSource : public VideoSinkSource {
+class PRISMA_EXPORT CameraSource : public VideoSinkSource {
     Q_OBJECT
 public:
     CameraSource();
@@ -93,7 +94,7 @@ private:
 };
 
 /// Fichier vidéo ou audio. Le son est envoyé dans le mixeur (canal dédié).
-class MediaSource : public VideoSinkSource {
+class PRISMA_EXPORT MediaSource : public VideoSinkSource {
     Q_OBJECT
 public:
     MediaSource();

@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include "core/Filter.h"
 #include "core/Source.h"
 #include <QJsonObject>
@@ -9,7 +10,7 @@ namespace prisma {
 
 /// Un calque : une source + position/taille/rotation + chaîne de filtres.
 /// Les coordonnées sont en pixels du canevas ; (x, y) = coin haut-gauche avant rotation.
-class SceneItem {
+class PRISMA_EXPORT SceneItem {
 public:
     explicit SceneItem(std::shared_ptr<Source> source);
 

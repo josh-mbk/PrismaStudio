@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include <QElapsedTimer>
 #include <QImage>
 #include <QObject>
@@ -17,7 +18,7 @@ namespace prisma {
 ///   - audio : PCM s16le 48 kHz stéréo via un petit serveur TCP local (127.0.0.1)
 /// ffmpeg se charge de l'encodage (x264 / NVENC / QSV / AMF / VideoToolbox), du multiplexage et du réseau.
 /// Deux instances indépendantes permettent d'enregistrer ET de diffuser en même temps.
-class FfmpegOutput : public QObject {
+class PRISMA_EXPORT FfmpegOutput : public QObject {
     Q_OBJECT
 public:
     struct Config {

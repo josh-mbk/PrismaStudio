@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include "core/Property.h"
 #include <QImage>
 #include <QObject>
@@ -12,7 +13,7 @@ class AudioMixer;
 
 /// Classe de base de toutes les sources (capture, image, texte, ... et sources de plugins).
 /// Une source produit des images via frame(). Elle peut aussi alimenter le mixeur audio.
-class Source : public QObject {
+class PRISMA_EXPORT Source : public QObject {
     Q_OBJECT
 public:
     explicit Source(QObject* parent = nullptr);

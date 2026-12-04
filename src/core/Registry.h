@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include "core/Filter.h"
 #include "core/Source.h"
 #include <QList>
@@ -9,7 +10,7 @@ namespace prisma {
 
 /// Registre des types de sources et de filtres. Les types intégrés et ceux des plugins
 /// s'enregistrent exactement de la même manière.
-class Registry {
+class PRISMA_EXPORT Registry {
 public:
     struct SourceType { QString id, name; std::function<Source*()> create; };
     struct FilterType { QString id, name; std::function<Filter*()> create; };
@@ -33,6 +34,6 @@ private:
 };
 
 /// Enregistre toutes les sources/filtres intégrés (appelé une fois au démarrage).
-void registerBuiltinTypes(Registry& registry);
+PRISMA_EXPORT void registerBuiltinTypes(Registry& registry);
 
 } // namespace prisma

@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include "core/Scene.h"
 #include <QString>
 
@@ -7,7 +8,7 @@ namespace prisma {
 class AudioMixer;
 
 /// Collection de scènes + scène active. Sérialisable en JSON.
-class Project {
+class PRISMA_EXPORT Project {
 public:
     Project() { reset(); }
 

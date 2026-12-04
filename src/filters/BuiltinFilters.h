@@ -1,10 +1,11 @@
 #pragma once
+#include "core/Export.h"
 #include "core/Filter.h"
 
 namespace prisma {
 
 /// Luminosité, contraste, saturation, gamma, opacité.
-class ColorCorrectionFilter : public Filter {
+class PRISMA_EXPORT ColorCorrectionFilter : public Filter {
     Q_OBJECT
 public:
     QString typeId() const override { return "color_correction"; }
@@ -14,7 +15,7 @@ public:
 };
 
 /// Suppression de fond (vert, bleu ou couleur libre) par distance dans le plan Cb/Cr.
-class ChromaKeyFilter : public Filter {
+class PRISMA_EXPORT ChromaKeyFilter : public Filter {
     Q_OBJECT
 public:
     QString typeId() const override { return "chroma_key"; }
@@ -23,7 +24,7 @@ public:
     QImage apply(const QImage& in) override;
 };
 
-class CropFilter : public Filter {
+class PRISMA_EXPORT CropFilter : public Filter {
     Q_OBJECT
 public:
     QString typeId() const override { return "crop"; }
@@ -32,7 +33,7 @@ public:
     QImage apply(const QImage& in) override;
 };
 
-class MirrorFilter : public Filter {
+class PRISMA_EXPORT MirrorFilter : public Filter {
     Q_OBJECT
 public:
     QString typeId() const override { return "mirror"; }

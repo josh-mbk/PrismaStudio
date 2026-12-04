@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include <QAudioDevice>
 #include <QAudioFormat>
 #include <QObject>
@@ -12,7 +13,7 @@ namespace prisma {
 /// Un canal du mixeur audio. Reçoit de l'audio dans n'importe quel format (entier/flottant,
 /// mono/stéréo, toute fréquence), le convertit en float stéréo 48 kHz et le met en file d'attente.
 /// Le mixeur vient ensuite "tirer" des blocs réguliers via mixInto().
-class AudioChannel : public QObject {
+class PRISMA_EXPORT AudioChannel : public QObject {
     Q_OBJECT
 public:
     static constexpr int kSampleRate = 48000;
@@ -60,7 +61,7 @@ private:
 };
 
 /// Canal alimenté par un périphérique d'entrée (micro, ou "moniteur"/loopback pour le son du bureau).
-class AudioInputChannel : public AudioChannel {
+class PRISMA_EXPORT AudioInputChannel : public AudioChannel {
     Q_OBJECT
 public:
     AudioInputChannel(const QAudioDevice& device, const QString& name, QObject* parent = nullptr);

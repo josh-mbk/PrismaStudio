@@ -1,4 +1,5 @@
 #pragma once
+#include "core/Export.h"
 #include "core/SceneItem.h"
 #include <QJsonObject>
 #include <memory>
@@ -6,7 +7,7 @@
 namespace prisma {
 
 /// Une scène : une pile de calques. items[0] est le calque du fond, le dernier est au-dessus.
-class Scene {
+class PRISMA_EXPORT Scene {
 public:
     explicit Scene(QString name = {}) : name(std::move(name)) {}
 
