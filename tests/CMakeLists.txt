@@ -1,0 +1,5 @@
+find_package(Qt6 REQUIRED COMPONENTS Test)
+add_executable(test_core test_core.cpp)
+target_link_libraries(test_core PRIVATE prisma_core Qt6::Test)
+add_test(NAME test_core COMMAND test_core)
+set_tests_properties(test_core PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")

@@ -1,0 +1,12 @@
+build/
+build-*/
+out/
+.cache/
+.vscode/
+.idea/
+CMakeUserPresets.json
+CMakeLists.txt.user
+*.autosave
+compile_commands.json
+*.mkv
+*.mp4
