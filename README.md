@@ -1,5 +1,6 @@
 # Prisma Studio
 **Logiciel créé par : Josué Mumbuku Mpewa**
+
 Studio de capture, de mixage et de diffusion en direct.
 C++17 · Qt 6.8 · CMake · encodage via ffmpeg · licence MIT.
 
