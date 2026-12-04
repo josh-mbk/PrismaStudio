@@ -101,7 +101,7 @@ void MainWindow::buildMenus() {
     help->addAction(tr("À propos de Prisma Studio"), this, [this] {
         QMessageBox::about(this, tr("Prisma Studio"),
                            tr("<b>Prisma Studio %1</b><br>Studio de capture, de mixage et de diffusion.<br>"
-                              "Licence MIT.").arg(QApplication::applicationVersion()));
+                              "Fondateur et auteur : Josué Mumbuku Mpewa<br>Licence MIT.").arg(QApplication::applicationVersion()));
     });
 }
 
