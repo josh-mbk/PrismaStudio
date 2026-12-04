@@ -21,6 +21,9 @@ public:
     explicit PluginManager(PluginHost* host) : m_host(host) {}
     ~PluginManager();
 
+    PluginManager(const PluginManager&) = delete;
+    PluginManager& operator=(const PluginManager&) = delete;
+
     static QStringList defaultDirs();
     void loadAll(const QStringList& dirs = defaultDirs());
     const QList<Info>& plugins() const { return m_infos; }
